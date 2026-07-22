@@ -312,7 +312,7 @@ def teacher_screen_login():
     st.space()
 
 
-    teacher_username = st.text_input("Enter username", placeholder='ananyaroy')
+    teacher_username = st.text_input("Enter username", placeholder='Choose a username')
 
     teacher_pass = st.text_input("Enter password", type='password', placeholder="Enter password")
 
@@ -370,9 +370,8 @@ def teacher_screen_register():
     st.space()
 
     
-    teacher_username = st.text_input("Enter username", placeholder='ananyaroy')
-
-    teacher_name = st.text_input("Enter name", placeholder='Ananya Roy')
+    teacher_username = st.text_input("Enter username", placeholder='Choose a username')
+    teacher_name = st.text_input("Enter name", placeholder='Your Full Name')
 
     teacher_pass = st.text_input("Enter password", type='password', placeholder="Enter password")
 
